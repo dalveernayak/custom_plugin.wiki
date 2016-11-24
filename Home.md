@@ -1,12 +1,16 @@
 Welcome to the custom_plugin wiki!
 
-=== Custom plugin ===
+# === Custom plugin ===
 Contributors:Dalveer Nayak
 Donate link: http://www.a2zmp.com/
 Tags: You can create any type plugin after look these files, custom plugin wordpress tutorial for beginners, beginners can learn to create custom plugin with easy code and understand, wordpress plugin creation for beginners
 Requires at least: 4.1
 Tested up to: 4.1
-== Description ==
+
+***
+
+
+# == Description ==
 
 You can create any type plugin after look these files, custom plugin wordpress tutorial for beginners, beginners can learn to create custom plugin with easy code and understand, wordpress plugin creation for beginners, create custom plugin, how we create custom plugin, custom plugin development for beginners,
 Copy one of the following shorcodes into any post inside Wordpress visual editor:
