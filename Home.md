@@ -1,11 +1,11 @@
 Welcome to the custom_plugin wiki!
 
 # === Custom plugin ===
-Contributors:Dalveer Nayak
-Donate link: http://www.a2zmp.com/
+Contributors:Dalveer Nayak<br/>
+Donate link: http://www.a2zmp.com/<br/>
 Tags: You can create any type plugin after look these files, custom plugin wordpress tutorial for beginners, beginners can learn to create custom plugin with easy code and understand, wordpress plugin creation for beginners
-Requires at least: 4.1
-Tested up to: 4.1
+Requires at least: 4.1<br/>
+Tested up to: 4.1<br/>
 
 ***
 
